@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hapticpilot.hcitech.org/sitemap.xml
